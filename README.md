@@ -1,6 +1,6 @@
 # Privacy Policy — PrepTUS
 
-**Last Updated: February 15, 2026**
+**Last Updated: April 11, 2026**
 
 ## 1. Introduction
 
@@ -76,7 +76,7 @@ Payments are processed through the Apple App Store. Apple handles all payment in
 ## 5. Data Storage and Security
 
 - Account data is stored securely using Firebase Authentication
-- Quiz history and study sets are stored locally on your device using SwiftData
+- Generated quizzes and flashcards are stored in your account on Firebase Firestore and synced in real time
 - We do not store your uploaded images on our servers after processing
 - We implement reasonable security measures to protect your data
 - No method of electronic storage is 100% secure, and we cannot guarantee absolute security
@@ -84,7 +84,7 @@ Payments are processed through the Apple App Store. Apple handles all payment in
 ## 6. Data Retention
 
 - Account information is retained as long as your account is active
-- Locally stored quiz data remains on your device until you delete it or uninstall the App
+- Quiz and flashcard data is stored in Firestore and remains accessible as long as your account is active
 - Uploaded images are processed in real-time and not retained on our servers
 
 ## 7. Your Rights
